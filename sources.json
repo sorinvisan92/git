@@ -9,50 +9,10 @@
     {
       "repo": "JustAnotherPU/mgu-apps",
       "enabled": true,
-      "channel": "releases",
+      "channel": "prereleases",
       "include": [],
       "exclude": [],
-      "notes": "Sursa canonică pentru jap-node22 și jap-wireproxy; prima în listă, deci câștigă la conflicte de ID."
-    },
-    {
-      "repo": "JustAnotherPU/moonride",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "Moonride: streaming Moonlight; cere jap-node22."
-    },
-    {
-      "repo": "JustAnotherPU/ridetube",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "Publică și o copie a jap-node22: rămâne cea din mgu-apps (prioritate)."
-    },
-    {
-      "repo": "JustAnotherPU/ridewatch",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": ""
-    },
-    {
-      "repo": "JustAnotherPU/waze-hud",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "Waze HUD (fork al Waze on cluster). Nu poate rula împreună cu Waze on cluster din robertnisipeanu/idrive-apps; acela e exclus mai jos."
-    },
-    {
-      "repo": "bimmer-lab/apps",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "Repo tree: aplicațiile se construiesc pe unitate."
+      "notes": "Obligatoriu pentru dependente runtime (jap-node22 pentru Moonride, wireproxy/Tailscale, iDrive Monitor)"
     },
     {
       "repo": "cauliflowermossgrape/idrive7-apps",
@@ -60,15 +20,15 @@
       "channel": "releases",
       "include": [],
       "exclude": [],
-      "notes": "Repo tree, sursă implicită în MGU Store; furnizează mgu-inputgate și idrive7-renderd."
+      "notes": "Repo de baza (include utilitare de sistem si mgu-uplink)"
     },
     {
       "repo": "robertnisipeanu/idrive-apps",
       "enabled": true,
       "channel": "releases",
       "include": [],
-      "exclude": ["robertn_waze_cluster", "waze-on-cluster"],
-      "notes": "Furnizează cluster-render (cerut de waze-hud și idv7lol). Waze on cluster exclus în favoarea JustAnotherPU/waze-hud."
+      "exclude": [],
+      "notes": "Repo de baza aplicatii iDrive 7"
     },
     {
       "repo": "ALMSTRA/idv7lol",
@@ -76,55 +36,23 @@
       "channel": "releases",
       "include": [],
       "exclude": [],
-      "notes": ""
+      "notes": "Repo de baza (teme cluster, cluster-render, Waze on cluster)"
     },
     {
-      "repo": "timokhin/id7-eq-config",
+      "repo": "bimmer-lab/apps",
       "enabled": true,
       "channel": "releases",
       "include": [],
       "exclude": [],
-      "notes": ""
+      "notes": "Cluster Themes (GT3, Vector, M view) si HUD Widgets"
     },
     {
-      "repo": "dorindumitras/ambient-drive",
+      "repo": "JustAnotherPU/waze-hud",
       "enabled": true,
       "channel": "releases",
       "include": [],
       "exclude": [],
-      "notes": ""
-    },
-    {
-      "repo": "aurelmarius/bmw-apps",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": ""
-    },
-    {
-      "repo": "idrive-labs/mgu-apps",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "La 2026-12-11 repository-ul nu era public (inexistent sau privat)."
-    },
-    {
-      "repo": "giuseppesalatino-boop/True-Time",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "La 2026-12-11 repository-ul nu era public (inexistent sau privat)."
-    },
-    {
-      "repo": "clucraft/jellyfin-idrive",
-      "enabled": true,
-      "channel": "releases",
-      "include": [],
-      "exclude": [],
-      "notes": "Repo tree: aplicația și tool-ul se construiesc pe unitate."
+      "notes": "Waze turn-by-turn pe HUD/cluster - atentie la conflict daca folosesti alta versiune de Waze-on-cluster"
     },
     {
       "repo": "jonthepilot/apps",
@@ -132,7 +60,159 @@
       "channel": "releases",
       "include": [],
       "exclude": [],
-      "notes": "Repo tree: aplicațiile se construiesc pe unitate."
+      "notes": "Teme cluster (GT3, Track, Retro 80s)"
+    },
+    {
+      "repo": "alexarghir98/AAR",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Teme cluster AAR"
+    },
+    {
+      "repo": "FDX100/KB",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Teme cluster bazate pe cluster-render"
+    },
+    {
+      "repo": "JustAnotherPU/moonride",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Client Moonlight game streaming (depinde de jap-node22 din JustAnotherPU/mgu-apps)"
+    },
+    {
+      "repo": "JustAnotherPU/ridetube",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Client YouTube nativ cu SponsorBlock (depinde de mgu-uplink)"
+    },
+    {
+      "repo": "JustAnotherPU/ridewatch",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Camere live UniFi Protect / RTSP"
+    },
+    {
+      "repo": "clucraft/jellyfin-idrive",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Drivefin - client Jellyfin"
+    },
+    {
+      "repo": "markoni1408/mgu-homeassistant",
+      "enabled": true,
+      "channel": "prereleases",
+      "include": [],
+      "exclude": [],
+      "notes": "Client Home Assistant - scriptul trebuie sa il ignore elegant daca nu are inca assets compilate in Releases"
+    },
+    {
+      "repo": "timokhin/id7-eq-config",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "EQ Config - profiluri egalizator, sound-stage si surround"
+    },
+    {
+      "repo": "dorindumitras/ambient-drive",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Schimbare automata lumini ambientale in functie de modul de condus"
+    },
+    {
+      "repo": "aurelmarius/bmw-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Engine Care si Hybrid Cost"
+    },
+    {
+      "repo": "idrive-labs/mgu-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Suita iDrive Labs (Sideways telemetrie drift etc.)"
+    },
+    {
+      "repo": "giuseppesalatino-boop/True-Time",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Masurare 0-100, 100-200, 1/4 mile, 100-0 cu corectie de panta"
+    },
+    {
+      "repo": "grabandrey/m-drive-control",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Dashboard M Drive si controale MHD+"
+    },
+    {
+      "repo": "hexlay/idrive7-custom-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Aplicatii custom (Spotify / M-Copilot)"
+    },
+    {
+      "repo": "Noahbg/mgu-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "OBD Bridge pentru BM3 peste hotspot"
+    },
+    {
+      "repo": "Alvis1337/mgu-ethanol",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Afisare senzor etanol"
+    },
+    {
+      "repo": "aurelmarius/bmw-games",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Jocuri GPU 60 fps (Snake etc.)"
+    },
+    {
+      "repo": "kxrxh/doodle-jump-mgu",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Doodle Jump"
+    },
+    {
+      "repo": "iAbadia/idrive-games",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Mini-jocuri pentru iDrive"
     }
   ]
 }
