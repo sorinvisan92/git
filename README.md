@@ -91,7 +91,7 @@ Câmpurile necunoscute, repo-urile duplicate și ID-urile aflate și în `includ
 
 - la fiecare 6 ore (cron);
 - manual (Actions → *Sync MGU catalog* → *Run workflow*), cu opțiunile `dry_run` și `publish_mode`;
-- la push pe `main` care modifică `sources.json` (sau `catalog.json`, după un PR de sincronizare aprobat).
+- la push pe `main` care modifică `sources.json`, `scripts/` sau workflow-ul (și `catalog.json`, după un PR de sincronizare aprobat).
 
 Workflow-ul are permisiunile minime (`contents: write`, `pull-requests: write`) și un grup de concurență, deci două sincronizări nu rulează simultan. Rezumatul (pachete noi, actualizate, neschimbate, erori, conflicte, dependențe) apare în pagina rulării.
 

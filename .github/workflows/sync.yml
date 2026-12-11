@@ -18,6 +18,9 @@ on:
     branches: [main]
     paths:
       - sources.json
+      # a change of the sync logic regenerates the catalog at once
+      - scripts/**
+      - .github/workflows/sync.yml
       # a merged sync pull request: its catalog.json goes to the release
       - catalog.json
 
