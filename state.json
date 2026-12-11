@@ -1,8 +1,8 @@
 {
   "catalog": {
-    "components": 24,
-    "sha256": "540a7f97b108fcf0cfa2d4085c122b5126ece183b520391f2f6a8d14fae374bf",
-    "updatedAt": "2026-12-11T18:32:17Z"
+    "components": 37,
+    "sha256": "da2c530cceaeef37dd917767f3cd4db42558e3fe932cc42ab3fed225f587bbf5",
+    "updatedAt": "2026-12-11T19:40:56Z"
   },
   "packages": {
     "aurelm-myairplay": {
@@ -33,6 +33,36 @@
       "verified": true,
       "version": "1.0.2"
     },
+    "aurelm_apex_chase": {
+      "artifact": {
+        "name": "aurelm_apex_chase@1.0.0.tgz",
+        "sha256": "21c78f14db74f9e08210862fa16d100e9af010244933c769bb9083764267c02b",
+        "size": 570128,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_apex_chase%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    "aurelm_blackjack": {
+      "artifact": {
+        "name": "aurelm_blackjack@1.0.1.tgz",
+        "sha256": "128e7261e22a43d3d441c998a694a3891cc171cec16d20aa1740bcfd5b6c6fd5",
+        "size": 573880,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_blackjack%401.0.1.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.1"
+    },
     "aurelm_engine_care": {
       "artifact": {
         "name": "aurelm_engine_care@1.5.2.tgz",
@@ -61,6 +91,36 @@
       "verified": true,
       "version": "1.1.2"
     },
+    "aurelm_lap_record": {
+      "artifact": {
+        "name": "aurelm_lap_record@1.0.0.tgz",
+        "sha256": "f3923efc0a55b9b08a1feb34ff8583de2a320d64a6472e26ce6e37539bef0b31",
+        "size": 574607,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lap_record%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    "aurelm_lucky_sevens": {
+      "artifact": {
+        "name": "aurelm_lucky_sevens@1.1.0.tgz",
+        "sha256": "e5ab4ccce1f2f9159eaba91c251caa3c2485b4daf08ee812517000303557708a",
+        "size": 573862,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_lucky_sevens%401.1.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.1.0"
+    },
     "aurelm_myairplay": {
       "artifact": {
         "name": "aurelm_myairplay@1.0.3.tgz",
@@ -74,6 +134,111 @@
       "tag": "catalog",
       "verified": true,
       "version": "1.0.3"
+    },
+    "aurelm_pinball": {
+      "artifact": {
+        "name": "aurelm_pinball@1.0.1.tgz",
+        "sha256": "3be0eccdcb00e908dc45d4c9597a56a3cd2e3be1a5d35218c2782aba8e50a374",
+        "size": 577802,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pinball%401.0.1.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.1"
+    },
+    "aurelm_pit_wall": {
+      "artifact": {
+        "name": "aurelm_pit_wall@1.0.0.tgz",
+        "sha256": "63053576847bc45d1a76a43d77cc11cf33a7d1d4f64307eb8a48de6bc952de31",
+        "size": 565262,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_pit_wall%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    "aurelm_ridge_duel": {
+      "artifact": {
+        "name": "aurelm_ridge_duel@1.0.1.tgz",
+        "sha256": "2c6d8790aa914dd935f0d96035a2616b0317473d87f4797e591d1004a548bcc9",
+        "size": 577789,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_ridge_duel%401.0.1.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.1"
+    },
+    "aurelm_snake": {
+      "artifact": {
+        "name": "aurelm_snake@1.0.0.tgz",
+        "sha256": "bc2e4a76023e0b2a778e722d69aed4ad90a9b7eb21324d624f13fd54ef61c014",
+        "size": 557582,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_snake%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    "aurelm_solitaire": {
+      "artifact": {
+        "name": "aurelm_solitaire@1.0.0.tgz",
+        "sha256": "742ed7f80b4169341a68675aa226b445398f24898f39906f53e6358aae980c3e",
+        "size": 570552,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_solitaire%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
+    },
+    "aurelm_street_siege": {
+      "artifact": {
+        "name": "aurelm_street_siege@1.1.0.tgz",
+        "sha256": "2963f545b959e9d009a68bb19edcf0ae0fce5b53cff3768f1341f4911d6fc49e",
+        "size": 576692,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_street_siege%401.1.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:27Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.1.0"
+    },
+    "aurelm_track_defender": {
+      "artifact": {
+        "name": "aurelm_track_defender@1.0.0.tgz",
+        "sha256": "14f972b3cd7e41e0addff451164226b90cf25ff69f27a71d63b2449018dec378",
+        "size": 564807,
+        "url": "https://github.com/aurelmarius/bmw-games/releases/download/v1.1.11/aurelm_track_defender%401.0.0.tgz"
+      },
+      "assetUpdatedAt": "2026-11-07T15:22:28Z",
+      "kind": "app",
+      "source": "aurelmarius/bmw-games",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "v1.1.11",
+      "verified": true,
+      "version": "1.0.0"
     },
     "aurelm_tvhplayer": {
       "artifact": {
@@ -341,6 +506,34 @@
       "tag": "catalog",
       "verified": true,
       "version": "1.4.0"
+    },
+    "robertn_waze_cluster": {
+      "artifact": {
+        "name": "robertn_waze_cluster@0.7.1.tgz",
+        "sha256": "2996de06057ae552837996759ba93d2d80a99f3f9edadcbfa10fd342b6e338dc",
+        "size": 110466,
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/robertn_waze_cluster%400.7.1/robertn_waze_cluster%400.7.1.tgz"
+      },
+      "kind": "app",
+      "source": "robertnisipeanu/idrive-apps",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "robertn_waze_cluster@0.7.1",
+      "verified": true,
+      "version": "0.7.1"
+    },
+    "waze-on-cluster": {
+      "artifact": {
+        "name": "waze-on-cluster@0.16.1.tgz",
+        "sha256": "09594b2226f26edb51a9ac764b522907a8c53a1878d7321e9d3110669f2f631d",
+        "size": 4191906,
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/waze-on-cluster%400.16.1/waze-on-cluster%400.16.1.tgz"
+      },
+      "kind": "tool",
+      "source": "robertnisipeanu/idrive-apps",
+      "syncedAt": "2026-12-11T19:40:56Z",
+      "tag": "waze-on-cluster@0.16.1",
+      "verified": true,
+      "version": "0.16.1"
     }
   },
   "schema": 1,
@@ -353,6 +546,32 @@
       },
       "status": "ok",
       "upstreamSha256": "8b46df652d22ff6f1d0dc9271182df73f82326b7e9ca5d79eab743c57a59213e"
+    },
+    "Alvis1337/mgu-ethanol": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "688f3f8832c3af6e9230a0453a319b710e33e4a2",
+      "inventory": [
+        {
+          "id": "alvis_ethanol",
+          "kind": "app",
+          "version": "0.3.2"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "FDX100/KB": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "e675a4dafb9a81d2e55e4899a58c2172d4fc9caf",
+      "inventory": [
+        {
+          "id": "kurdbimmer_themes",
+          "kind": "app",
+          "version": "0.38.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
     },
     "JustAnotherPU/mgu-apps": {
       "changedAt": "2026-12-11T17:46:02Z",
@@ -407,6 +626,47 @@
       "status": "ok",
       "upstreamSha256": "ea7a6f74987201af0cc303c8fe7c4c66bf0e734f6c153cf300f828fb95fe7708"
     },
+    "Noahbg/mgu-apps": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "3853c99c99c1e610ae0dee3547a1429b0c097300",
+      "inventory": [
+        {
+          "id": "mgu-fscpatch",
+          "kind": "tool",
+          "version": "1.0.0"
+        },
+        {
+          "id": "mgu-obd-adapter",
+          "kind": "tool",
+          "version": "1.0.0"
+        },
+        {
+          "id": "noahg_fscpatcher",
+          "kind": "app",
+          "version": "1.0.0"
+        },
+        {
+          "id": "noahg_obdbridge",
+          "kind": "app",
+          "version": "1.0.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "alexarghir98/AAR": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "4c7fa7c3fad5983b5266f55e492b845f96d8ca51",
+      "inventory": [
+        {
+          "id": "aar_cluster_themes",
+          "kind": "app",
+          "version": "1.3.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
     "aurelmarius/bmw-apps": {
       "changedAt": "2026-12-11T17:46:02Z",
       "layout": "catalog",
@@ -421,6 +681,24 @@
       },
       "status": "ok",
       "upstreamSha256": "0179df215bc37a421657ebce8b14b9933640b00d963cef30b6c7af029ea42907"
+    },
+    "aurelmarius/bmw-games": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "layout": "releases",
+      "published": {
+        "aurelm_apex_chase": "1.0.0",
+        "aurelm_blackjack": "1.0.1",
+        "aurelm_lap_record": "1.0.0",
+        "aurelm_lucky_sevens": "1.1.0",
+        "aurelm_pinball": "1.0.1",
+        "aurelm_pit_wall": "1.0.0",
+        "aurelm_ridge_duel": "1.0.1",
+        "aurelm_snake": "1.0.0",
+        "aurelm_solitaire": "1.0.0",
+        "aurelm_street_siege": "1.1.0",
+        "aurelm_track_defender": "1.0.0"
+      },
+      "status": "ok"
     },
     "bimmer-lab/apps": {
       "changedAt": "2026-12-11T17:46:02Z",
@@ -566,6 +844,65 @@
       "errorSince": "2026-12-11T17:46:02Z",
       "status": "error"
     },
+    "grabandrey/m-drive-control": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "adae50442434f731ac4e0a694e209c272819cbfb",
+      "inventory": [
+        {
+          "id": "andrei_mdrive",
+          "kind": "app",
+          "version": "0.9.1"
+        },
+        {
+          "id": "idrive7-renderd",
+          "kind": "tool",
+          "version": "2.1.19"
+        },
+        {
+          "id": "mgu-inputgate",
+          "kind": "tool",
+          "version": "1.2.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "hexlay/idrive7-custom-apps": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "190168b5c6b6d1ef4c8ed7d566c3fda9abc0fe01",
+      "inventory": [
+        {
+          "id": "m_copilot",
+          "kind": "app",
+          "version": "2.0.0"
+        },
+        {
+          "id": "speed_limit",
+          "kind": "app",
+          "version": "1.0.13"
+        },
+        {
+          "id": "spotify",
+          "kind": "app",
+          "version": "2.0.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "iAbadia/idrive-games": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "247324d718be76d5380ce148561676d495c61d26",
+      "inventory": [
+        {
+          "id": "iabadia_m_arcade",
+          "kind": "app",
+          "version": "0.1.3"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
     "idrive-labs/mgu-apps": {
       "error": "repository not found (deleted, renamed or private)",
       "errorSince": "2026-12-11T17:46:02Z",
@@ -584,6 +921,24 @@
           "id": "idrive_hud_widgets",
           "kind": "app",
           "version": "0.10.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "kxrxh/doodle-jump-mgu": {
+      "error": "repository not found (deleted, renamed or private)",
+      "errorSince": "2026-12-11T19:40:56Z",
+      "status": "error"
+    },
+    "markoni1408/mgu-homeassistant": {
+      "changedAt": "2026-12-11T19:40:56Z",
+      "commit": "49f3c93ce844626f0548e371a1cc36aaf79b3dfe",
+      "inventory": [
+        {
+          "id": "mdev_homeassistant",
+          "kind": "app",
+          "version": "0.1.0"
         }
       ],
       "layout": "repo-tree",

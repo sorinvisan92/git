@@ -131,7 +131,7 @@ npm test
 ## Catalog
 
 <!-- BEGIN GENERATED CATALOG (scripts/sync.mjs) -->
-_Catalog actualizat la 2026-12-11 · 24 pachete · `catalog.json` SHA-256 `540a7f97b108fcf0cfa2d4085c122b5126ece183b520391f2f6a8d14fae374bf`_
+_Catalog actualizat la 2026-12-11 · 37 pachete · `catalog.json` SHA-256 `da2c530cceaeef37dd917767f3cd4db42558e3fe932cc42ab3fed225f587bbf5`_
 
 ### Aplicații și unelte agregate
 
@@ -139,9 +139,20 @@ _Catalog actualizat la 2026-12-11 · 24 pachete · `catalog.json` SHA-256 `540a7
 |---|---|---|---|---|---|
 | myAirPlay service | `aurelm-myairplay` | tool | 1.0.1 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
 | TVH Player service | `aurelm-tvhplayer` | tool | 1.0.2 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
+| Apex Chase | `aurelm_apex_chase` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Blackjack | `aurelm_blackjack` | app | 1.0.1 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
 | Engine Care | `aurelm_engine_care` | app | 1.5.2 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
 | Hybrid Cost | `aurelm_hybrid_cost` | app | 1.1.2 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
+| Lap Record | `aurelm_lap_record` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Lucky Sevens | `aurelm_lucky_sevens` | app | 1.1.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
 | myAirPlay | `aurelm_myairplay` | app | 1.0.3 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
+| M Pinball | `aurelm_pinball` | app | 1.0.1 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Pit Wall | `aurelm_pit_wall` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Ridge Duel | `aurelm_ridge_duel` | app | 1.0.1 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Snake | `aurelm_snake` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Solitaire | `aurelm_solitaire` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Street Siege | `aurelm_street_siege` | app | 1.1.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
+| Track Defender | `aurelm_track_defender` | app | 1.0.0 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | 2026-12-11 |
 | TVH Player | `aurelm_tvhplayer` | app | 1.0.7 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
 | Wheel Heating | `aurelm_wheel_heat` | app | 1.0.6 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | 2026-12-11 |
 | Cluster renderer | `cluster-render` | tool | 0.9.4 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | 2026-12-11 |
@@ -161,27 +172,39 @@ _Catalog actualizat la 2026-12-11 · 24 pachete · `catalog.json` SHA-256 `540a7
 | iDrive Monitor | `jap_sysmon` | app | 1.0.6 | [JustAnotherPU/mgu-apps](https://github.com/JustAnotherPU/mgu-apps) | 2026-12-11 |
 | Waze HUD | `jap_waze_cluster` | app | 1.0.2 | [JustAnotherPU/waze-hud](https://github.com/JustAnotherPU/waze-hud) | 2026-12-11 |
 | Full-width touch | `mgu-render-id7-touch` | tool | 1.4.0 | [JustAnotherPU/ridetube](https://github.com/JustAnotherPU/ridetube) | 2026-12-11 |
+| Maps on cluster | `robertn_waze_cluster` | app | 0.7.1 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | 2026-12-11 |
+| Maps on cluster | `waze-on-cluster` | tool | 0.16.1 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | 2026-12-11 |
 
 ### Surse monitorizate
 
 | # | Sursă | Layout | Stare | În catalog | Note |
 |---|---|---|---|---|---|
-| 1 | [JustAnotherPU/mgu-apps](https://github.com/JustAnotherPU/mgu-apps) | release `catalog` | ok | 3 | Sursa canonică pentru jap-node22 și jap-wireproxy; prima în listă, deci câștigă la conflicte de ID. |
-| 2 | [JustAnotherPU/moonride](https://github.com/JustAnotherPU/moonride) | release `catalog` | ok | 2 | Moonride: streaming Moonlight; cere jap-node22. |
-| 3 | [JustAnotherPU/ridetube](https://github.com/JustAnotherPU/ridetube) | release `catalog` | ok | 3 | Publică și o copie a jap-node22: rămâne cea din mgu-apps (prioritate). |
-| 4 | [JustAnotherPU/ridewatch](https://github.com/JustAnotherPU/ridewatch) | release `catalog` | ok | 2 |  |
-| 5 | [JustAnotherPU/waze-hud](https://github.com/JustAnotherPU/waze-hud) | release `catalog` | ok | 2 | Waze HUD (fork al Waze on cluster). Nu poate rula împreună cu Waze on cluster din robertnisipeanu/idrive-apps; acela e exclus mai jos. |
-| 6 | [bimmer-lab/apps](https://github.com/bimmer-lab/apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo tree: aplicațiile se construiesc pe unitate. |
-| 7 | [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo tree, sursă implicită în MGU Store; furnizează mgu-inputgate și idrive7-renderd. |
-| 8 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | release `catalog` | ok | 1 | Furnizează cluster-render (cerut de waze-hud și idv7lol). Waze on cluster exclus în favoarea JustAnotherPU/waze-hud. |
-| 9 | [ALMSTRA/idv7lol](https://github.com/ALMSTRA/idv7lol) | release `catalog` | ok | 1 |  |
-| 10 | [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config) | assets în releases | ok | 1 |  |
-| 11 | [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive) | release `catalog` | ok | 2 |  |
-| 12 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | release `catalog` | ok | 7 |  |
-| 13 | [idrive-labs/mgu-apps](https://github.com/idrive-labs/mgu-apps) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | La 2026-12-11 repository-ul nu era public (inexistent sau privat). |
-| 14 | [giuseppesalatino-boop/True-Time](https://github.com/giuseppesalatino-boop/True-Time) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | La 2026-12-11 repository-ul nu era public (inexistent sau privat). |
-| 15 | [clucraft/jellyfin-idrive](https://github.com/clucraft/jellyfin-idrive) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo tree: aplicația și tool-ul se construiesc pe unitate. |
-| 16 | [jonthepilot/apps](https://github.com/jonthepilot/apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo tree: aplicațiile se construiesc pe unitate. |
+| 1 | [JustAnotherPU/mgu-apps](https://github.com/JustAnotherPU/mgu-apps) | release `catalog` | ok | 3 | Obligatoriu pentru dependente runtime (jap-node22 pentru Moonride, wireproxy/Tailscale, iDrive Monitor) |
+| 2 | [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo de baza (include utilitare de sistem si mgu-uplink) |
+| 3 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | release `catalog` | ok | 3 | Repo de baza aplicatii iDrive 7 |
+| 4 | [ALMSTRA/idv7lol](https://github.com/ALMSTRA/idv7lol) | release `catalog` | ok | 1 | Repo de baza (teme cluster, cluster-render, Waze on cluster) |
+| 5 | [bimmer-lab/apps](https://github.com/bimmer-lab/apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Cluster Themes (GT3, Vector, M view) si HUD Widgets |
+| 6 | [JustAnotherPU/waze-hud](https://github.com/JustAnotherPU/waze-hud) | release `catalog` | ok | 2 | Waze turn-by-turn pe HUD/cluster - atentie la conflict daca folosesti alta versiune de Waze-on-cluster |
+| 7 | [jonthepilot/apps](https://github.com/jonthepilot/apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Teme cluster (GT3, Track, Retro 80s) |
+| 8 | [alexarghir98/AAR](https://github.com/alexarghir98/AAR) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Teme cluster AAR |
+| 9 | [FDX100/KB](https://github.com/FDX100/KB) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Teme cluster bazate pe cluster-render |
+| 10 | [JustAnotherPU/moonride](https://github.com/JustAnotherPU/moonride) | release `catalog` | ok | 2 | Client Moonlight game streaming (depinde de jap-node22 din JustAnotherPU/mgu-apps) |
+| 11 | [JustAnotherPU/ridetube](https://github.com/JustAnotherPU/ridetube) | release `catalog` | ok | 3 | Client YouTube nativ cu SponsorBlock (depinde de mgu-uplink) |
+| 12 | [JustAnotherPU/ridewatch](https://github.com/JustAnotherPU/ridewatch) | release `catalog` | ok | 2 | Camere live UniFi Protect / RTSP |
+| 13 | [clucraft/jellyfin-idrive](https://github.com/clucraft/jellyfin-idrive) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Drivefin - client Jellyfin |
+| 14 | [markoni1408/mgu-homeassistant](https://github.com/markoni1408/mgu-homeassistant) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Client Home Assistant - scriptul trebuie sa il ignore elegant daca nu are inca assets compilate in Releases |
+| 15 | [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config) | assets în releases | ok | 1 | EQ Config - profiluri egalizator, sound-stage si surround |
+| 16 | [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive) | release `catalog` | ok | 2 | Schimbare automata lumini ambientale in functie de modul de condus |
+| 17 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | release `catalog` | ok | 7 | Engine Care si Hybrid Cost |
+| 18 | [idrive-labs/mgu-apps](https://github.com/idrive-labs/mgu-apps) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | Suita iDrive Labs (Sideways telemetrie drift etc.) |
+| 19 | [giuseppesalatino-boop/True-Time](https://github.com/giuseppesalatino-boop/True-Time) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | Masurare 0-100, 100-200, 1/4 mile, 100-0 cu corectie de panta |
+| 20 | [grabandrey/m-drive-control](https://github.com/grabandrey/m-drive-control) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Dashboard M Drive si controale MHD+ |
+| 21 | [hexlay/idrive7-custom-apps](https://github.com/hexlay/idrive7-custom-apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Aplicatii custom (Spotify / M-Copilot) |
+| 22 | [Noahbg/mgu-apps](https://github.com/Noahbg/mgu-apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | OBD Bridge pentru BM3 peste hotspot |
+| 23 | [Alvis1337/mgu-ethanol](https://github.com/Alvis1337/mgu-ethanol) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Afisare senzor etanol |
+| 24 | [aurelmarius/bmw-games](https://github.com/aurelmarius/bmw-games) | assets în releases | ok | 11 | Jocuri GPU 60 fps (Snake etc.) |
+| 25 | [kxrxh/doodle-jump-mgu](https://github.com/kxrxh/doodle-jump-mgu) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | Doodle Jump |
+| 26 | [iAbadia/idrive-games](https://github.com/iAbadia/idrive-games) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Mini-jocuri pentru iDrive |
 
 ### Surse de adăugat direct în MGU Store
 
@@ -189,8 +212,16 @@ Aceste repo-uri publică doar cod sursă (`mgu-repo.json`), pe care unitatea îl
 
 | Sursă | Componente |
 |---|---|
-| [bimmer-lab/apps](https://github.com/bimmer-lab/apps) | `cluster_themes` 0.19.11, `idrive_hud_widgets` 0.15.10 |
 | [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) | `ambient_config` 2.8.13, `brake_test` 1.5.34, `car_vitals` 2.28.7, `doom` 1.7.33, `draggy` 2.7.14, `dtc_scanner` 2.15.9, `dyno` 1.6.15, `edrive` 2.11.23, `gforce` 1.7.8, `idrive7-renderd` 2.1.19, `live_adjustments` 0.9.25, `live_data` 1.2.17, `mgu-inputgate` 1.2.2, `redline` 2.1.17, `service` 1.7.8, `warmup` 1.12.12, `zf8hp` 1.5.20 |
-| [clucraft/jellyfin-idrive](https://github.com/clucraft/jellyfin-idrive) | `clucraft-jellyfin` 0.1.0, `clucraft_jellyfin` 0.1.0 |
+| [bimmer-lab/apps](https://github.com/bimmer-lab/apps) | `cluster_themes` 0.19.11, `idrive_hud_widgets` 0.15.10 |
 | [jonthepilot/apps](https://github.com/jonthepilot/apps) | `cluster_themes` 0.13.24, `idrive_hud_widgets` 0.10.0 |
+| [alexarghir98/AAR](https://github.com/alexarghir98/AAR) | `aar_cluster_themes` 1.3.0 |
+| [FDX100/KB](https://github.com/FDX100/KB) | `kurdbimmer_themes` 0.38.0 |
+| [clucraft/jellyfin-idrive](https://github.com/clucraft/jellyfin-idrive) | `clucraft-jellyfin` 0.1.0, `clucraft_jellyfin` 0.1.0 |
+| [markoni1408/mgu-homeassistant](https://github.com/markoni1408/mgu-homeassistant) | `mdev_homeassistant` 0.1.0 |
+| [grabandrey/m-drive-control](https://github.com/grabandrey/m-drive-control) | `andrei_mdrive` 0.9.1, `idrive7-renderd` 2.1.19, `mgu-inputgate` 1.2.0 |
+| [hexlay/idrive7-custom-apps](https://github.com/hexlay/idrive7-custom-apps) | `m_copilot` 2.0.0, `speed_limit` 1.0.13, `spotify` 2.0.0 |
+| [Noahbg/mgu-apps](https://github.com/Noahbg/mgu-apps) | `mgu-fscpatch` 1.0.0, `mgu-obd-adapter` 1.0.0, `noahg_fscpatcher` 1.0.0, `noahg_obdbridge` 1.0.0 |
+| [Alvis1337/mgu-ethanol](https://github.com/Alvis1337/mgu-ethanol) | `alvis_ethanol` 0.3.2 |
+| [iAbadia/idrive-games](https://github.com/iAbadia/idrive-games) | `iabadia_m_arcade` 0.1.3 |
 <!-- END GENERATED CATALOG -->
