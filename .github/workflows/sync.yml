@@ -1,0 +1,100 @@
+name: Sync MGU catalog
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry-run: read every source and report, change nothing'
+        type: boolean
+        default: false
+      publish_mode:
+        description: 'PUBLISH_MODE for this run (default: the repository variable, else direct)'
+        type: choice
+        options: [default, direct, pr]
+        default: default
+  push:
+    branches: [main]
+    paths:
+      - sources.json
+      # a merged sync pull request: its catalog.json goes to the release
+      - catalog.json
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: mgu-catalog-sync
+  cancel-in-progress: false
+
+env:
+  CATALOG_BRANCH: main
+  SYNC_BRANCH: catalog-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      DRY_RUN: ${{ inputs.dry_run == true }}
+      PUBLISH_MODE: ${{ (inputs.publish_mode != '' && inputs.publish_mode != 'default') && inputs.publish_mode || vars.PUBLISH_MODE || 'direct' }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Check the configuration
+        run: |
+          case "$PUBLISH_MODE" in
+            direct|pr) ;;
+            *) echo "::error::PUBLISH_MODE must be 'direct' or 'pr' (got '$PUBLISH_MODE')"; exit 1 ;;
+          esac
+          if [ "$DRY_RUN" != true ] && [ "$GITHUB_REF_NAME" != "$CATALOG_BRANCH" ]; then
+            echo "::notice::Running on $GITHUB_REF_NAME: only $CATALOG_BRANCH is committed and published, so this run changes nothing"
+          fi
+
+      - name: Unit tests
+        run: node --test "test/*.test.mjs"
+
+      - name: Sync upstream sources
+        id: sync
+        run: node scripts/sync.mjs ${{ (env.DRY_RUN == 'true' || github.ref_name != env.CATALOG_BRANCH) && '--dry-run' || '' }} --summary "$RUNNER_TEMP/summary.md"
+
+      - name: Commit to ${{ env.CATALOG_BRANCH }}
+        if: env.DRY_RUN != 'true' && github.ref_name == env.CATALOG_BRANCH && env.PUBLISH_MODE == 'direct' && steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog.json state.json README.md
+          git commit -m 'catalog: sync upstream sources'
+          git push origin "HEAD:$CATALOG_BRANCH"
+
+      - name: Open or update the sync pull request
+        if: env.DRY_RUN != 'true' && github.ref_name == env.CATALOG_BRANCH && env.PUBLISH_MODE == 'pr' && steps.sync.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$SYNC_BRANCH"
+          git add catalog.json state.json README.md
+          git commit -m 'catalog: sync upstream sources'
+          git push --force origin "$SYNC_BRANCH"
+          # Back to the approved catalog: only what is merged into the branch gets published.
+          git switch "$CATALOG_BRANCH"
+          body="$RUNNER_TEMP/summary.md"
+          number=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=$GITHUB_REPOSITORY_OWNER:$SYNC_BRANCH" --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$number" -F "body=@$body" --jq '.html_url'
+          else
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title='Catalog MGU: actualizări upstream' \
+              -f head="$SYNC_BRANCH" -f base="$CATALOG_BRANCH" -F "body=@$body" --jq '.html_url'
+          fi
+
+      - name: Publish catalog.json to the "catalog" release
+        if: github.ref_name == env.CATALOG_BRANCH
+        run: node scripts/sync.mjs publish ${{ env.DRY_RUN == 'true' && '--dry-run' || '' }}

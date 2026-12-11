@@ -1,0 +1,138 @@
+{
+  "reference": [
+    {
+      "repo": "robertnisipeanu/mgu-store",
+      "notes": "Sursa built-in a MGU Store (mgu-deploy, mgu-render, mgu-python, mgu-uplink...). Citită doar pentru verificarea dependențelor; id-urile ei nu sunt republicate."
+    }
+  ],
+  "sources": [
+    {
+      "repo": "JustAnotherPU/mgu-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Sursa canonică pentru jap-node22 și jap-wireproxy; prima în listă, deci câștigă la conflicte de ID."
+    },
+    {
+      "repo": "JustAnotherPU/moonride",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Moonride: streaming Moonlight; cere jap-node22."
+    },
+    {
+      "repo": "JustAnotherPU/ridetube",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Publică și o copie a jap-node22: rămâne cea din mgu-apps (prioritate)."
+    },
+    {
+      "repo": "JustAnotherPU/ridewatch",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": ""
+    },
+    {
+      "repo": "JustAnotherPU/waze-hud",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Waze HUD (fork al Waze on cluster). Nu poate rula împreună cu Waze on cluster din robertnisipeanu/idrive-apps; acela e exclus mai jos."
+    },
+    {
+      "repo": "bimmer-lab/apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Repo tree: aplicațiile se construiesc pe unitate."
+    },
+    {
+      "repo": "cauliflowermossgrape/idrive7-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Repo tree, sursă implicită în MGU Store; furnizează mgu-inputgate și idrive7-renderd."
+    },
+    {
+      "repo": "robertnisipeanu/idrive-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": ["robertn_waze_cluster", "waze-on-cluster"],
+      "notes": "Furnizează cluster-render (cerut de waze-hud și idv7lol). Waze on cluster exclus în favoarea JustAnotherPU/waze-hud."
+    },
+    {
+      "repo": "ALMSTRA/idv7lol",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": ""
+    },
+    {
+      "repo": "timokhin/id7-eq-config",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": ""
+    },
+    {
+      "repo": "dorindumitras/ambient-drive",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": ""
+    },
+    {
+      "repo": "aurelmarius/bmw-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": ""
+    },
+    {
+      "repo": "idrive-labs/mgu-apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "La 2026-12-11 repository-ul nu era public (inexistent sau privat)."
+    },
+    {
+      "repo": "giuseppesalatino-boop/True-Time",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "La 2026-12-11 repository-ul nu era public (inexistent sau privat)."
+    },
+    {
+      "repo": "clucraft/jellyfin-idrive",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Repo tree: aplicația și tool-ul se construiesc pe unitate."
+    },
+    {
+      "repo": "jonthepilot/apps",
+      "enabled": true,
+      "channel": "releases",
+      "include": [],
+      "exclude": [],
+      "notes": "Repo tree: aplicațiile se construiesc pe unitate."
+    }
+  ]
+}

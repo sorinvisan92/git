@@ -1,0 +1,643 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "aurelm-myairplay",
+      "kind": "tool",
+      "version": "1.0.1",
+      "title": "myAirPlay service",
+      "description": "For the app myAirPlay: the AirPlay receiver \"BMW iDrive\" (UxPlay's protocol on the head unit). The iPhone's screen mirroring decoded on the GPU into mgu-render's frame file and its sound into SmartXbar's CarLife input; a video sent with the AirPlay button (YouTube) played by its own player from the internet (mgu-uplink, through a proxy running as uid 13102). Opens the firewall for its ports only while the receiver runs.",
+      "author": "aurelmarius",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm-myairplay@1.0.1.tgz",
+        "size": 3214981,
+        "sha256": "e9593c58d06e8d3b0d68f9ddbc431a14ed71066ef098cac30ba6dae809271b52",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm-myairplay@1.0.1.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true
+    },
+    {
+      "id": "aurelm-tvhplayer",
+      "kind": "tool",
+      "version": "1.0.2",
+      "title": "TVH Player service",
+      "description": "For the app TVH Player: Tvheadend's channels on the head unit. The channel comes with one of the server's transcoding profiles (mgu-hd, mgu-sd, mgu-low: H.264 deinterlaced by the server, AAC, MPEG-TS), is decoded on the GPU into mgu-render's frame file (the app shows it while parked) and played into SmartXbar's CarLife input. Signs in once from the phone (a page on the car Wi-Fi, opened from the app's QR code); keeps the server, the user and the password (root's, 0600). Its internet goes through mgu-uplink, as uid 13103 only; the player runs as nobody.",
+      "author": "aurelmarius",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm-tvhplayer@1.0.2.tgz",
+        "size": 927711,
+        "sha256": "f1016ecd1b8b3a6a7582090899dc80a66f5c4b661b52f13e395a319ba0844899",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm-tvhplayer@1.0.2.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-uplink": "0.7.0"
+      },
+      "uninstallable": true
+    },
+    {
+      "id": "aurelm_engine_care",
+      "kind": "app",
+      "version": "1.5.2",
+      "title": "Engine Care",
+      "description": "PHEV B48 operating hours, EV vs ICE split, cold hard starts, engine runs that never warm the oil, battery charge at engine starts and true oil degradation next to BMW CBS",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm_engine_care@1.5.2.tgz",
+        "size": 570802,
+        "sha256": "f005b335d91355d9c8eb301d95cdf43d09333c95355a16fbe056e6737dcfad76",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_engine_care@1.5.2.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_engine_care.png",
+      "iconSha256": "e00267cdc7e01dd2d0af2da474ecd811e8725708e96c933786f5023a4802d60b"
+    },
+    {
+      "id": "aurelm_hybrid_cost",
+      "kind": "app",
+      "version": "1.1.2",
+      "title": "Hybrid Cost",
+      "description": "PHEV running cost calculator: live electric vs petrol cost per 100 km in 11 currencies, dynamic torque split, trip savings and a price editor for fuel and electricity",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm_hybrid_cost@1.1.2.tgz",
+        "size": 566753,
+        "sha256": "a4a92d1ec96d34ca497ccadc685e9f47c911880e06010ea79adb938bd820aae6",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_hybrid_cost@1.1.2.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_hybrid_cost.png",
+      "iconSha256": "37cc0d55a3ba679809bee3ad470d0d8a5693033f795736bb8c413105d0d8d290"
+    },
+    {
+      "id": "aurelm_myairplay",
+      "kind": "app",
+      "version": "1.0.3",
+      "title": "myAirPlay",
+      "description": "The head unit as an AirPlay receiver for an iPhone: screen mirroring on the centre screen with the sound on the car's speakers (also with wireless CarPlay connected), and videos sent with the AirPlay button (YouTube) played by the head unit itself, with their controls on the iDrive. The picture shows while parked. Needs the myAirPlay service.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm_myairplay@1.0.3.tgz",
+        "size": 577609,
+        "sha256": "ccc73914700cfabbcf7db6fefc31940a5f03518cb901b21f4e53a67619bcd964",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_myairplay@1.0.3.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_myairplay.png",
+      "iconSha256": "eacf6d436d58a4113184b9b3b2306012cc5d52ec1d6c8d0f264371fbd00522bb",
+      "requires": {
+        "aurelm-myairplay": "1.0.0"
+      }
+    },
+    {
+      "id": "aurelm_tvhplayer",
+      "kind": "app",
+      "version": "1.0.7",
+      "title": "TVH Player",
+      "description": "Tvheadend's TV channels on the centre screen: sign in once from the phone (QR code), then Watch, Channel + / -, or the channel list over the picture. Skip < > on the steering wheel changes the channel. The picture shows while parked, the sound plays on the car's speakers. The server transcodes (profiles mgu-hd, mgu-sd, mgu-low: H.264 deinterlaced, AAC) and the profile goes down by itself when the internet is slow. Needs the TVH Player service.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm_tvhplayer@1.0.7.tgz",
+        "size": 616892,
+        "sha256": "ee0d34fe3f77717c03b46820486f66ef9d764c4db0c49077eb2bf3640e753930",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_tvhplayer@1.0.7.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_tvhplayer.png",
+      "iconSha256": "e58caa374e89c36706b63b11ea562c86fb7fa80f7ef42d01b10cd2ff049c55b8",
+      "requires": {
+        "aurelm-tvhplayer": "1.0.2"
+      }
+    },
+    {
+      "id": "aurelm_wheel_heat",
+      "kind": "app",
+      "version": "1.0.6",
+      "title": "Wheel Heating",
+      "description": "Steering wheel heating on/off from a favourite button: for a heated iDrive 8 (LCI) steering wheel without its own button, fitted to an iDrive 7 car",
+      "mguHmi": [
+        "ID7"
+      ],
+      "artifact": {
+        "name": "aurelm_wheel_heat@1.0.6.tgz",
+        "size": 560882,
+        "sha256": "54cb1363d3a2d71d108f42b2e250a164537fe916434118f35bd14b532e85b840",
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_wheel_heat@1.0.6.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_wheel_heat.png",
+      "iconSha256": "6438eafb37a036fc896dc49765c821760fd37a7fd5be52ca2cfbb11c1cc64920"
+    },
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "title": "Cluster renderer",
+      "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget",
+      "version": "0.9.4",
+      "artifact": {
+        "name": "cluster-render@0.9.4.tgz",
+        "size": 1147721,
+        "sha256": "d2025e043421db3600fa1c1ea16ae639f7ec7f21cd378f5048ded3b2ad9d1241",
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.9.4/cluster-render%400.9.4.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.4.0"
+      },
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "uninstallable": true,
+      "texts": {
+        "ar": {
+          "title": "عارض لوحة العدادات",
+          "description": "يرسم طبقات جميع التطبيقات على لوحة العدادات وشاشة HUD، مع مشاركة خانات العرض وحصة رفع واحدة"
+        },
+        "cs": {
+          "title": "Renderer přístrojového štítu",
+          "description": "Kreslí vrstvy všech aplikací na přístrojový štít a HUD a sdílí přitom pozice na displeji a jeden společný rozpočet nahrávání"
+        },
+        "da": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle apps' lag på instrumentpanelet og HUD'en og deler visningspladserne og ét fælles uploadbudget"
+        },
+        "de": {
+          "title": "Kombi-Renderer",
+          "description": "Zeichnet die Ebenen aller Apps im Kombiinstrument und im HUD und teilt dabei die Anzeigeplätze und ein gemeinsames Upload-Budget auf"
+        },
+        "el": {
+          "title": "Μηχανή απόδοσης πίνακα οργάνων",
+          "description": "Σχεδιάζει τα επίπεδα όλων των εφαρμογών στον πίνακα οργάνων και στο HUD, μοιράζοντας τις θέσεις της οθόνης και ένα κοινό όριο μεταφόρτωσης"
+        },
+        "es-US": {
+          "title": "Renderizador del tablero",
+          "description": "Dibuja las capas de todas las apps en el tablero de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "es": {
+          "title": "Renderizador del cuadro",
+          "description": "Dibuja las capas de todas las apps en el cuadro de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "fi": {
+          "title": "Mittariston piirtäjä",
+          "description": "Piirtää kaikkien sovellusten tasot mittaristoon ja HUD-näyttöön ja jakaa näyttöpaikat ja yhteisen latausbudjetin"
+        },
+        "fr-CA": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "fr": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "he": {
+          "title": "מנוע התצוגה של לוח המחוונים",
+          "description": "מצייר את השכבות של כל האפליקציות בלוח המחוונים וב-HUD, תוך שיתוף משבצות התצוגה ומכסת העלאה אחת"
+        },
+        "hu": {
+          "title": "Műszerfal-megjelenítő",
+          "description": "Minden alkalmazás rétegeit megjeleníti a műszerfalon és a HUD-on, közösen használva a megjelenítési helyeket és egyetlen feltöltési keretet"
+        },
+        "id": {
+          "title": "Perender panel instrumen",
+          "description": "Menggambar lapisan setiap aplikasi di panel instrumen dan HUD, berbagi slot layar dan satu kuota unggahan"
+        },
+        "it": {
+          "title": "Renderer del quadro",
+          "description": "Disegna i livelli di tutte le app sul quadro strumenti e sull'HUD, condividendo gli slot di visualizzazione e un unico budget di trasferimento"
+        },
+        "ja": {
+          "title": "メーターレンダラー",
+          "description": "すべてのアプリのレイヤーをメーターとHUDに描画し、表示スロットと共通のアップロード枠を共有します"
+        },
+        "ko": {
+          "title": "계기판 렌더러",
+          "description": "모든 앱의 레이어를 계기판과 HUD에 그리며, 디스플레이 슬롯과 하나의 업로드 예산을 공유합니다"
+        },
+        "nb": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle appers lag i instrumentpanelet og på HUD-en og deler visningsplassene og ett felles opplastingsbudsjett"
+        },
+        "nl": {
+          "title": "Instrumentpaneel-renderer",
+          "description": "Tekent de lagen van alle apps op het instrumentpaneel en de HUD en verdeelt de weergaveplaatsen en één gedeeld uploadbudget"
+        },
+        "pl": {
+          "title": "Renderer zestawu wskaźników",
+          "description": "Rysuje warstwy wszystkich aplikacji na zestawie wskaźników i wyświetlaczu HUD, dzieląc miejsca na ekranie i jeden wspólny budżet przesyłania"
+        },
+        "pt-BR": {
+          "title": "Renderizador do painel",
+          "description": "Desenha as camadas de todos os apps no painel de instrumentos e no HUD, compartilhando as posições da tela e um único orçamento de envio"
+        },
+        "pt": {
+          "title": "Renderizador do quadrante",
+          "description": "Desenha as camadas de todas as apps no quadrante de instrumentos e no HUD, partilhando as posições do ecrã e um único orçamento de carregamento"
+        },
+        "ro": {
+          "title": "Randare bord",
+          "description": "Desenează straturile tuturor aplicațiilor pe bordul digital și pe HUD, împărțind pozițiile de afișare și un singur buget de transfer"
+        },
+        "ru": {
+          "title": "Рендерер приборной панели",
+          "description": "Отрисовывает слои всех приложений на приборной панели и HUD, распределяя места на экране и общий лимит загрузки"
+        },
+        "sk": {
+          "title": "Vykresľovanie prístrojovej dosky",
+          "description": "Vykresľuje vrstvy všetkých aplikácií na prístrojovej doske a HUD, so spoločnými zobrazovacími pozíciami a jedným spoločným limitom prenosu"
+        },
+        "sl": {
+          "title": "Izris na armaturi",
+          "description": "Izriše plasti vseh aplikacij na armaturni plošči in HUD ter si deli mesta prikaza in en skupni proračun prenosa"
+        },
+        "sv": {
+          "title": "Kombiinstrumentets renderare",
+          "description": "Ritar alla appars lager i kombiinstrumentet och på HUD:en och delar på visningsplatserna och en gemensam uppladdningsbudget"
+        },
+        "th": {
+          "title": "ตัวเรนเดอร์หน้าปัด",
+          "description": "วาดเลเยอร์ของทุกแอปบนหน้าปัดและ HUD โดยใช้ช่องแสดงผลและโควตาการอัปโหลดร่วมกัน"
+        },
+        "tr": {
+          "title": "Gösterge oluşturucu",
+          "description": "Tüm uygulamaların katmanlarını gösterge panelinde ve HUD'da çizer; ekran yuvalarını ve tek bir aktarım bütçesini paylaşır"
+        },
+        "uk": {
+          "title": "Рендерер панелі приладів",
+          "description": "Відображає шари всіх програм на панелі приладів і HUD, розподіляючи місця на екрані та спільний ліміт завантаження"
+        },
+        "vi": {
+          "title": "Trình hiển thị bảng đồng hồ",
+          "description": "Vẽ các lớp của mọi ứng dụng trên bảng đồng hồ và HUD, dùng chung các vị trí hiển thị và một hạn mức tải lên"
+        },
+        "zh-CN": {
+          "title": "仪表盘渲染器",
+          "description": "在仪表盘和 HUD 上绘制所有应用的图层，共享显示槽位和同一上传额度"
+        },
+        "zh-TW": {
+          "title": "儀表板繪製器",
+          "description": "在儀表板與 HUD 上繪製所有應用程式的圖層，共用顯示欄位與同一份上傳額度"
+        }
+      },
+      "highest": "0.9.4"
+    },
+    {
+      "id": "dorin-ambient",
+      "kind": "tool",
+      "title": "Ambient Drive Service",
+      "version": "0.2.6",
+      "description": "Applies Ambient Drive lighting rules and stores settings between restarts. Required by Ambient Drive.",
+      "author": "Dorin Dumitras",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "icon": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/ambient-drive.png",
+      "iconSha256": "48372523397c31a145d63c9193622db096ffb07b8f18fe4d6034bd7d53f63609",
+      "artifact": {
+        "name": "dorin-ambient@0.2.6.tgz",
+        "url": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/dorin-ambient@0.2.6.tgz",
+        "size": 13813,
+        "sha256": "fa2219a1427f3d0dd1c26a26495872e3a8a6822eae79d29f341a771879ebc919"
+      }
+    },
+    {
+      "id": "dorin_ambientdrive",
+      "kind": "app",
+      "title": "Ambient Drive",
+      "version": "0.2.8",
+      "description": "Follows the selected driving mode and M/S program with factory ambient-light presets. Shows the selected colour and automation state in a Home widget. iDrive 7 test release.",
+      "author": "Dorin Dumitras",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "dorin-ambient": "0.2.6"
+      },
+      "icon": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/ambient-drive.png",
+      "iconSha256": "48372523397c31a145d63c9193622db096ffb07b8f18fe4d6034bd7d53f63609",
+      "artifact": {
+        "name": "dorin_ambientdrive@0.2.8.tgz",
+        "url": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/dorin_ambientdrive@0.2.8.tgz",
+        "size": 840260,
+        "sha256": "1666574030bfcc6ea07a386b937f0fe69566ab976aaf8f3aab4b1a183a4903c0"
+      }
+    },
+    {
+      "id": "idv7lol",
+      "kind": "app",
+      "title": "idv7lol",
+      "description": "Your own layout on the whole instrument cluster: themes made with idv7lol Studio, drawn by the cluster itself",
+      "author": "ALMSTRA",
+      "version": "0.2.35",
+      "artifact": {
+        "name": "idv7lol@0.2.35.tgz",
+        "size": 2476008,
+        "sha256": "60dd51e6e364935878d3c5607ce35c2f48a32b70ac38179f1d6efa133b8474bb",
+        "url": "https://github.com/ALMSTRA/idv7lol/releases/download/catalog/idv7lol%400.2.35.tgz"
+      },
+      "icon": "https://github.com/ALMSTRA/idv7lol/releases/download/catalog/idv7lol.png",
+      "iconSha256": "bd5998c4316a0de0488888fcf66b0cfda5e08adf180c3394d033e0151309c7e6",
+      "requires": {
+        "cluster-render": "0.8.7",
+        "mgu-deploy": "0.8.27"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-moonride",
+      "kind": "tool",
+      "title": "Moonride streaming service",
+      "description": "Moonride's background service: pairing, launch, the H.264/HEVC decoder (Intel MSDK) into mgu-render, the car's speakers, USB pads",
+      "author": "JustAnotherPU",
+      "version": "0.3.4",
+      "artifact": {
+        "name": "jap-moonride@0.3.4.tgz",
+        "size": 588700,
+        "sha256": "ef426b9b367c170becf76899306d584d899e34be4ef879aee71de04898dd24fb",
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap-moonride@0.3.4.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "jap-node22": "22.23.4"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-node22",
+      "kind": "tool",
+      "title": "Node.js 22",
+      "description": "Node.js 22 LTS for the background services of Moonride and RideTube (BMW's apps keep the system Node 8)",
+      "author": "JustAnotherPU",
+      "version": "22.23.4",
+      "artifact": {
+        "name": "jap-node22@22.23.4.tgz",
+        "size": 49203293,
+        "sha256": "c62a8e2a3803b858b4d1020cb19746c8bd9ae8b753145f80c5adf7d781692743",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-node22@22.23.4.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true
+    },
+    {
+      "id": "jap-ridetube-d",
+      "kind": "tool",
+      "title": "RideTube service",
+      "description": "The car side of RideTube, an unofficial client for YouTube: yt-dlp (from its official release, run in mgu-python) fetches as the daemon's own internet uid; search, feeds and thumbnails on the car (jap-node22); audio through the BMW MediaPlayer, video decoded by ytdec into the mgu-render video layer; TV device sign-in; controlled by the RideTube app over /run/jap-ridetube-d/ctl.sock",
+      "version": "0.5.13",
+      "artifact": {
+        "name": "jap-ridetube-d@0.5.13.tgz",
+        "size": 8916434,
+        "sha256": "0a8982fff1ba9eaca758ee3932fdd69f69057637221835f1d5fc66473ecaf1b0",
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap-ridetube-d@0.5.13.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "mgu-python": "1.0.2",
+        "jap-node22": "22.23.4",
+        "mgu-render": "0.6.11"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-ridewatch",
+      "kind": "tool",
+      "title": "RideWatch service",
+      "description": "The RideWatch app's background service: the stream and the events from your RideWatch server through a local SOCKS5 proxy, the H.264 decoder (Intel MSDK) into mgu-render",
+      "author": "JustAnotherPU",
+      "version": "0.3.2",
+      "artifact": {
+        "name": "jap-ridewatch@0.3.2.tgz",
+        "size": 387348,
+        "sha256": "be1111a4ade9e183d2b8e5221f84fb49d24e8aa49ecc56eb0a687dcb0a531515",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-ridewatch@0.3.2.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0",
+        "jap-node22": "22.23.4"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ]
+    },
+    {
+      "id": "jap-waze-on-cluster",
+      "kind": "tool",
+      "title": "Waze HUD on cluster",
+      "description": "Shows the CarPlay or Android Auto map on the instrument cluster and Waze's next turn on BMW's own HUD arrows: a root helper applies the reversible carplay and aapd patches where each is supported, and the capture, running from boot, decodes the map's H.264 and draws it through the cluster renderer whenever the stream flows. Stays off while robertnisipeanu's Waze on cluster is installed",
+      "version": "1.2.0",
+      "artifact": {
+        "name": "jap-waze-on-cluster@1.2.0.tgz",
+        "size": 2590020,
+        "sha256": "4dcf84662057a4b137427b5bbfd8f437faf715c270562113b03effb61fe7cfb6",
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap-waze-on-cluster%401.2.0/jap-waze-on-cluster%401.2.0.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "cluster-render": "0.3.7"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "jap-wireproxy",
+      "kind": "tool",
+      "title": "wireproxy",
+      "description": "A client for the WireGuard® protocol to your own server (no account, no relay), with a SOCKS5 server on 127.0.0.1; picks the endpoint, MTU and TCP send buffer for home Wi-Fi or 5G; does nothing until you write its configuration (README)",
+      "author": "JustAnotherPU",
+      "version": "1.1.3",
+      "artifact": {
+        "name": "jap-wireproxy@1.1.3.tgz",
+        "size": 5025473,
+        "sha256": "616e0ae1d48df67724f3c82b5ddce8d60d5fd28c02a65a7a21154e780fc8be8c",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-wireproxy@1.1.3.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true
+    },
+    {
+      "id": "jap_moonride",
+      "kind": "app",
+      "title": "Moonride",
+      "description": "Moonlight game streaming from your PC (Sunshine / Apollo / Vibepollo) on the iDrive 7 screen, parked only by default. Needs a USB gamepad (XInput) or the touchscreen.",
+      "author": "JustAnotherPU",
+      "version": "0.3.4",
+      "artifact": {
+        "name": "jap_moonride@0.3.4.tgz",
+        "size": 1223456,
+        "sha256": "530bb9b0cb00c3f40726307d50305401fdc2ffc7a97ba1a296276d0e2f2d05a5",
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap_moonride@0.3.4.tgz"
+      },
+      "requires": {
+        "jap-moonride": "0.3.4",
+        "mgu-render": "0.6.8"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap_moonride.png",
+      "iconSha256": "02f6374c9ccf1bb0f3d2d40015900b4442d93885e7757e65989c69577fceef71"
+    },
+    {
+      "id": "jap_ridetube",
+      "kind": "app",
+      "title": "RideTube",
+      "description": "Video in the car: an unofficial client for YouTube. Your Home, Subscriptions, Watch later, History and playlists (signed in on the car), search, channels and chapters; the sound through the car's media player, the picture only while parked (a podcast view while driving). Needs the jap-ridetube-d tool.",
+      "version": "0.7.2",
+      "artifact": {
+        "name": "jap_ridetube@0.7.2.tgz",
+        "size": 3717882,
+        "sha256": "9fae2869eafedd1aa045528a43253d375bee452061ea4a4ae1652c2383e683c5",
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap_ridetube@0.7.2.tgz"
+      },
+      "requires": {
+        "jap-ridetube-d": "0.5.13",
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap_ridetube.png",
+      "iconSha256": "afbf63c28de964d4f249f062bdbddf853fe1e676cc8d62f59028ea0f1c6a9876"
+    },
+    {
+      "id": "jap_ridewatch",
+      "kind": "app",
+      "title": "RideWatch",
+      "description": "Your UniFi Protect cameras on the iDrive 7 screen, parked only by default: the camera that matters big, the others beside it, a timeline of detections with their clips. Needs your own RideWatch server (Linux, ffmpeg) and a tunnel to it.",
+      "author": "JustAnotherPU",
+      "version": "0.3.2",
+      "artifact": {
+        "name": "jap_ridewatch@0.3.2.tgz",
+        "size": 1198526,
+        "sha256": "1aeffd39e93c0b2f0de57246852c8e8caa4c65a85db9cc16855416d2e35dbe87",
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_ridewatch@0.3.2.tgz"
+      },
+      "requires": {
+        "jap-ridewatch": "0.3.2",
+        "mgu-render": "0.6.8"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_ridewatch.png",
+      "iconSha256": "1b4c6c63e4cb78e4265de6bba0a5792a7fb81425f3082d69dc741b1c58319b99"
+    },
+    {
+      "id": "jap_sysmon",
+      "kind": "app",
+      "title": "iDrive Monitor",
+      "description": "The head unit's CPU, memory and graphics load, and a short pop-up when the iDrive runs short of them (CPU busy for 30 s, little free memory, apps near their memory cap). Starts with the head unit; no pop-up in reverse.",
+      "author": "JustAnotherPU",
+      "version": "1.0.6",
+      "artifact": {
+        "name": "jap_sysmon@1.0.6.tgz",
+        "size": 1127671,
+        "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon@1.0.6.tgz"
+      },
+      "requires": {
+        "mgu-render": "0.6.11",
+        "mgu-inputgate": "1.0.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "icon": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon.png",
+      "iconSha256": "a18bce2ddb06421caa29fcdd3fff0599819956e41eb7c9231f8e0adf653e16ef"
+    },
+    {
+      "id": "jap_waze_cluster",
+      "kind": "app",
+      "title": "Waze HUD",
+      "description": "Puts the CarPlay Waze map on the instrument cluster and Waze's turns on BMW's HUD: enable the patch from the HMI and the map follows CarPlay",
+      "version": "1.0.2",
+      "artifact": {
+        "name": "jap_waze_cluster@1.0.2.tgz",
+        "size": 51656,
+        "sha256": "a9c881818800ea79493237f3a88969edcae19db797bc7a18a9d903b5a0efd4bd",
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap_waze_cluster%401.0.2/jap_waze_cluster%401.0.2.tgz"
+      },
+      "build": "unit",
+      "requires": {
+        "jap-waze-on-cluster": "1.1.1"
+      },
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true
+    },
+    {
+      "id": "mgu-render-id7-touch",
+      "kind": "tool",
+      "title": "Full-width touch",
+      "description": "Lets full-screen apps (RideTube, Moonride) use the screen's left edge: both renderers get the whole screen as their touch area, so a tap on the strip where the back arrow usually is reaches the app instead of closing it. Leave such an app with the BACK or MENU button. Other apps keep the back arrow. Removing it takes effect at the next start of the head unit.",
+      "version": "1.4.0",
+      "artifact": {
+        "name": "mgu-render-id7-touch@1.4.0.tgz",
+        "size": 3499,
+        "sha256": "74606000de4c70b4e81c72f39bfc7ff5d96b89cc22706e02d8fcb2bcd612df84",
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/mgu-render-id7-touch@1.4.0.tgz"
+      },
+      "requires": {
+        "mgu-deploy": "0.7.0"
+      },
+      "uninstallable": true,
+      "mguHmi": [
+        "ID7"
+      ],
+      "optional": true
+    }
+  ]
+}

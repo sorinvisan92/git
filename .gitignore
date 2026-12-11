@@ -1,0 +1,6 @@
+node_modules/
+# Packages are never committed: the catalog points at the upstream releases.
+*.tgz
+*.mgu
+dist/
+.out/

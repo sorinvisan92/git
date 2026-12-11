@@ -1,0 +1,592 @@
+{
+  "catalog": {
+    "components": 23,
+    "sha256": "496a8ef609774e1dc51554b599d7dab802b2d9df2e5407c56d8d959939a397a0",
+    "updatedAt": "2026-12-11T17:46:02Z"
+  },
+  "packages": {
+    "aurelm-myairplay": {
+      "artifact": {
+        "name": "aurelm-myairplay@1.0.1.tgz",
+        "sha256": "e9593c58d06e8d3b0d68f9ddbc431a14ed71066ef098cac30ba6dae809271b52",
+        "size": 3214981,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm-myairplay@1.0.1.tgz"
+      },
+      "kind": "tool",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.1"
+    },
+    "aurelm-tvhplayer": {
+      "artifact": {
+        "name": "aurelm-tvhplayer@1.0.2.tgz",
+        "sha256": "f1016ecd1b8b3a6a7582090899dc80a66f5c4b661b52f13e395a319ba0844899",
+        "size": 927711,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm-tvhplayer@1.0.2.tgz"
+      },
+      "kind": "tool",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.2"
+    },
+    "aurelm_engine_care": {
+      "artifact": {
+        "name": "aurelm_engine_care@1.5.2.tgz",
+        "sha256": "f005b335d91355d9c8eb301d95cdf43d09333c95355a16fbe056e6737dcfad76",
+        "size": 570802,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_engine_care@1.5.2.tgz"
+      },
+      "kind": "app",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.5.2"
+    },
+    "aurelm_hybrid_cost": {
+      "artifact": {
+        "name": "aurelm_hybrid_cost@1.1.2.tgz",
+        "sha256": "a4a92d1ec96d34ca497ccadc685e9f47c911880e06010ea79adb938bd820aae6",
+        "size": 566753,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_hybrid_cost@1.1.2.tgz"
+      },
+      "kind": "app",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.1.2"
+    },
+    "aurelm_myairplay": {
+      "artifact": {
+        "name": "aurelm_myairplay@1.0.3.tgz",
+        "sha256": "ccc73914700cfabbcf7db6fefc31940a5f03518cb901b21f4e53a67619bcd964",
+        "size": 577609,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_myairplay@1.0.3.tgz"
+      },
+      "kind": "app",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.3"
+    },
+    "aurelm_tvhplayer": {
+      "artifact": {
+        "name": "aurelm_tvhplayer@1.0.7.tgz",
+        "sha256": "ee0d34fe3f77717c03b46820486f66ef9d764c4db0c49077eb2bf3640e753930",
+        "size": 616892,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_tvhplayer@1.0.7.tgz"
+      },
+      "kind": "app",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.7"
+    },
+    "aurelm_wheel_heat": {
+      "artifact": {
+        "name": "aurelm_wheel_heat@1.0.6.tgz",
+        "sha256": "54cb1363d3a2d71d108f42b2e250a164537fe916434118f35bd14b532e85b840",
+        "size": 560882,
+        "url": "https://github.com/aurelmarius/bmw-apps/releases/download/catalog/aurelm_wheel_heat@1.0.6.tgz"
+      },
+      "kind": "app",
+      "source": "aurelmarius/bmw-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.6"
+    },
+    "cluster-render": {
+      "artifact": {
+        "name": "cluster-render@0.9.4.tgz",
+        "sha256": "d2025e043421db3600fa1c1ea16ae639f7ec7f21cd378f5048ded3b2ad9d1241",
+        "size": 1147721,
+        "url": "https://github.com/robertnisipeanu/idrive-apps/releases/download/cluster-render%400.9.4/cluster-render%400.9.4.tgz"
+      },
+      "kind": "tool",
+      "source": "robertnisipeanu/idrive-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "cluster-render@0.9.4",
+      "verified": true,
+      "version": "0.9.4"
+    },
+    "dorin-ambient": {
+      "artifact": {
+        "name": "dorin-ambient@0.2.6.tgz",
+        "sha256": "fa2219a1427f3d0dd1c26a26495872e3a8a6822eae79d29f341a771879ebc919",
+        "size": 13813,
+        "url": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/dorin-ambient@0.2.6.tgz"
+      },
+      "kind": "tool",
+      "source": "dorindumitras/ambient-drive",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "v0.2.8",
+      "verified": true,
+      "version": "0.2.6"
+    },
+    "dorin_ambientdrive": {
+      "artifact": {
+        "name": "dorin_ambientdrive@0.2.8.tgz",
+        "sha256": "1666574030bfcc6ea07a386b937f0fe69566ab976aaf8f3aab4b1a183a4903c0",
+        "size": 840260,
+        "url": "https://github.com/dorindumitras/ambient-drive/releases/download/v0.2.8/dorin_ambientdrive@0.2.8.tgz"
+      },
+      "kind": "app",
+      "source": "dorindumitras/ambient-drive",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "v0.2.8",
+      "verified": true,
+      "version": "0.2.8"
+    },
+    "idv7lol": {
+      "artifact": {
+        "name": "idv7lol@0.2.35.tgz",
+        "sha256": "60dd51e6e364935878d3c5607ce35c2f48a32b70ac38179f1d6efa133b8474bb",
+        "size": 2476008,
+        "url": "https://github.com/ALMSTRA/idv7lol/releases/download/catalog/idv7lol%400.2.35.tgz"
+      },
+      "kind": "app",
+      "source": "ALMSTRA/idv7lol",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.2.35"
+    },
+    "jap-moonride": {
+      "artifact": {
+        "name": "jap-moonride@0.3.4.tgz",
+        "sha256": "ef426b9b367c170becf76899306d584d899e34be4ef879aee71de04898dd24fb",
+        "size": 588700,
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap-moonride@0.3.4.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/moonride",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.3.4"
+    },
+    "jap-node22": {
+      "artifact": {
+        "name": "jap-node22@22.23.4.tgz",
+        "sha256": "c62a8e2a3803b858b4d1020cb19746c8bd9ae8b753145f80c5adf7d781692743",
+        "size": 49203293,
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-node22@22.23.4.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/mgu-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "22.23.4"
+    },
+    "jap-ridetube-d": {
+      "artifact": {
+        "name": "jap-ridetube-d@0.5.13.tgz",
+        "sha256": "0a8982fff1ba9eaca758ee3932fdd69f69057637221835f1d5fc66473ecaf1b0",
+        "size": 8916434,
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap-ridetube-d@0.5.13.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/ridetube",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.5.13"
+    },
+    "jap-ridewatch": {
+      "artifact": {
+        "name": "jap-ridewatch@0.3.2.tgz",
+        "sha256": "be1111a4ade9e183d2b8e5221f84fb49d24e8aa49ecc56eb0a687dcb0a531515",
+        "size": 387348,
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap-ridewatch@0.3.2.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/ridewatch",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.3.2"
+    },
+    "jap-waze-on-cluster": {
+      "artifact": {
+        "name": "jap-waze-on-cluster@1.2.0.tgz",
+        "sha256": "4dcf84662057a4b137427b5bbfd8f437faf715c270562113b03effb61fe7cfb6",
+        "size": 2590020,
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap-waze-on-cluster%401.2.0/jap-waze-on-cluster%401.2.0.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/waze-hud",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "jap-waze-on-cluster@1.2.0",
+      "verified": true,
+      "version": "1.2.0"
+    },
+    "jap-wireproxy": {
+      "artifact": {
+        "name": "jap-wireproxy@1.1.3.tgz",
+        "sha256": "616e0ae1d48df67724f3c82b5ddce8d60d5fd28c02a65a7a21154e780fc8be8c",
+        "size": 5025473,
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap-wireproxy@1.1.3.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/mgu-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.1.3"
+    },
+    "jap_moonride": {
+      "artifact": {
+        "name": "jap_moonride@0.3.4.tgz",
+        "sha256": "530bb9b0cb00c3f40726307d50305401fdc2ffc7a97ba1a296276d0e2f2d05a5",
+        "size": 1223456,
+        "url": "https://github.com/JustAnotherPU/moonride/releases/download/catalog/jap_moonride@0.3.4.tgz"
+      },
+      "kind": "app",
+      "source": "JustAnotherPU/moonride",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.3.4"
+    },
+    "jap_ridetube": {
+      "artifact": {
+        "name": "jap_ridetube@0.7.2.tgz",
+        "sha256": "9fae2869eafedd1aa045528a43253d375bee452061ea4a4ae1652c2383e683c5",
+        "size": 3717882,
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/jap_ridetube@0.7.2.tgz"
+      },
+      "kind": "app",
+      "source": "JustAnotherPU/ridetube",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.7.2"
+    },
+    "jap_ridewatch": {
+      "artifact": {
+        "name": "jap_ridewatch@0.3.2.tgz",
+        "sha256": "1aeffd39e93c0b2f0de57246852c8e8caa4c65a85db9cc16855416d2e35dbe87",
+        "size": 1198526,
+        "url": "https://github.com/JustAnotherPU/ridewatch/releases/download/catalog/jap_ridewatch@0.3.2.tgz"
+      },
+      "kind": "app",
+      "source": "JustAnotherPU/ridewatch",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "0.3.2"
+    },
+    "jap_sysmon": {
+      "artifact": {
+        "name": "jap_sysmon@1.0.6.tgz",
+        "sha256": "8942dc1e87cf271eb07b028566c2c67fa947b546407727c3a3b464918b0d6114",
+        "size": 1127671,
+        "url": "https://github.com/JustAnotherPU/mgu-apps/releases/download/catalog/jap_sysmon@1.0.6.tgz"
+      },
+      "kind": "app",
+      "source": "JustAnotherPU/mgu-apps",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.0.6"
+    },
+    "jap_waze_cluster": {
+      "artifact": {
+        "name": "jap_waze_cluster@1.0.2.tgz",
+        "sha256": "a9c881818800ea79493237f3a88969edcae19db797bc7a18a9d903b5a0efd4bd",
+        "size": 51656,
+        "url": "https://github.com/JustAnotherPU/waze-hud/releases/download/jap_waze_cluster%401.0.2/jap_waze_cluster%401.0.2.tgz"
+      },
+      "kind": "app",
+      "source": "JustAnotherPU/waze-hud",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "jap_waze_cluster@1.0.2",
+      "verified": true,
+      "version": "1.0.2"
+    },
+    "mgu-render-id7-touch": {
+      "artifact": {
+        "name": "mgu-render-id7-touch@1.4.0.tgz",
+        "sha256": "74606000de4c70b4e81c72f39bfc7ff5d96b89cc22706e02d8fcb2bcd612df84",
+        "size": 3499,
+        "url": "https://github.com/JustAnotherPU/ridetube/releases/download/catalog/mgu-render-id7-touch@1.4.0.tgz"
+      },
+      "kind": "tool",
+      "source": "JustAnotherPU/ridetube",
+      "syncedAt": "2026-12-11T17:46:02Z",
+      "tag": "catalog",
+      "verified": true,
+      "version": "1.4.0"
+    }
+  },
+  "schema": 1,
+  "sources": {
+    "ALMSTRA/idv7lol": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "idv7lol": "0.2.35"
+      },
+      "status": "ok",
+      "upstreamSha256": "8b46df652d22ff6f1d0dc9271182df73f82326b7e9ca5d79eab743c57a59213e"
+    },
+    "JustAnotherPU/mgu-apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "jap-node22": "22.23.4",
+        "jap-wireproxy": "1.1.3",
+        "jap_sysmon": "1.0.6"
+      },
+      "status": "ok",
+      "upstreamSha256": "a93398279dad840f106aab9feca49e4ae043d1838985e43526c4faf46ee71fbf"
+    },
+    "JustAnotherPU/moonride": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "jap-moonride": "0.3.4",
+        "jap_moonride": "0.3.4"
+      },
+      "status": "ok",
+      "upstreamSha256": "e95cc55e2e89db7bd6a6b95e91fbbe9079676db43169209a2862b4e0c97492b2"
+    },
+    "JustAnotherPU/ridetube": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "jap-node22": "22.23.4",
+        "jap-ridetube-d": "0.5.13",
+        "jap_ridetube": "0.7.2",
+        "mgu-render-id7-touch": "1.4.0"
+      },
+      "status": "ok",
+      "upstreamSha256": "3621be454b1baa49dea4bbaa150e7b1e91de6dbabeedcc1871d6a263ea6009e9"
+    },
+    "JustAnotherPU/ridewatch": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "jap-ridewatch": "0.3.2",
+        "jap_ridewatch": "0.3.2"
+      },
+      "status": "ok",
+      "upstreamSha256": "f012ec1d12a0643b4783ffdfc5c2e3eb17029886e9b542a1cac4cf7b054b5fb6"
+    },
+    "JustAnotherPU/waze-hud": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "jap-waze-on-cluster": "1.2.0",
+        "jap_waze_cluster": "1.0.2"
+      },
+      "status": "ok",
+      "upstreamSha256": "ea7a6f74987201af0cc303c8fe7c4c66bf0e734f6c153cf300f828fb95fe7708"
+    },
+    "aurelmarius/bmw-apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "aurelm-myairplay": "1.0.1",
+        "aurelm-tvhplayer": "1.0.2",
+        "aurelm_engine_care": "1.5.2",
+        "aurelm_hybrid_cost": "1.1.2",
+        "aurelm_myairplay": "1.0.3",
+        "aurelm_tvhplayer": "1.0.7",
+        "aurelm_wheel_heat": "1.0.6"
+      },
+      "status": "ok",
+      "upstreamSha256": "0179df215bc37a421657ebce8b14b9933640b00d963cef30b6c7af029ea42907"
+    },
+    "bimmer-lab/apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "commit": "bfecc14c23053159a461fe39f8977fa9686d66bf",
+      "inventory": [
+        {
+          "id": "cluster_themes",
+          "kind": "app",
+          "version": "0.19.11"
+        },
+        {
+          "id": "idrive_hud_widgets",
+          "kind": "app",
+          "version": "0.15.10"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "cauliflowermossgrape/idrive7-apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "commit": "3fed1429b8f77b0b46d3aec0aec455f03296d4e8",
+      "inventory": [
+        {
+          "id": "ambient_config",
+          "kind": "app",
+          "version": "2.8.13"
+        },
+        {
+          "id": "brake_test",
+          "kind": "app",
+          "version": "1.5.34"
+        },
+        {
+          "id": "car_vitals",
+          "kind": "app",
+          "version": "2.28.7"
+        },
+        {
+          "id": "doom",
+          "kind": "app",
+          "version": "1.7.33"
+        },
+        {
+          "id": "draggy",
+          "kind": "app",
+          "version": "2.7.14"
+        },
+        {
+          "id": "dtc_scanner",
+          "kind": "app",
+          "version": "2.15.9"
+        },
+        {
+          "id": "dyno",
+          "kind": "app",
+          "version": "1.6.15"
+        },
+        {
+          "id": "edrive",
+          "kind": "app",
+          "version": "2.11.23"
+        },
+        {
+          "id": "gforce",
+          "kind": "app",
+          "version": "1.7.8"
+        },
+        {
+          "id": "idrive7-renderd",
+          "kind": "tool",
+          "version": "2.1.19"
+        },
+        {
+          "id": "live_adjustments",
+          "kind": "app",
+          "version": "0.9.25"
+        },
+        {
+          "id": "live_data",
+          "kind": "app",
+          "version": "1.2.17"
+        },
+        {
+          "id": "mgu-inputgate",
+          "kind": "tool",
+          "version": "1.2.2"
+        },
+        {
+          "id": "redline",
+          "kind": "app",
+          "version": "2.1.17"
+        },
+        {
+          "id": "service",
+          "kind": "app",
+          "version": "1.7.8"
+        },
+        {
+          "id": "warmup",
+          "kind": "app",
+          "version": "1.12.12"
+        },
+        {
+          "id": "zf8hp",
+          "kind": "app",
+          "version": "1.5.20"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "clucraft/jellyfin-idrive": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "commit": "f594ab61f417698146ca4214bbf6d1bf056ed2d1",
+      "inventory": [
+        {
+          "id": "clucraft-jellyfin",
+          "kind": "tool",
+          "version": "0.1.0"
+        },
+        {
+          "id": "clucraft_jellyfin",
+          "kind": "app",
+          "version": "0.1.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "dorindumitras/ambient-drive": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "dorin-ambient": "0.2.6",
+        "dorin_ambientdrive": "0.2.8"
+      },
+      "status": "ok",
+      "upstreamSha256": "807e70cfb53d6cc6005966b317c3a2f0becdef1ce7dced7bedd89cc578659a20"
+    },
+    "giuseppesalatino-boop/True-Time": {
+      "error": "repository not found (deleted, renamed or private)",
+      "errorSince": "2026-12-11T17:46:02Z",
+      "status": "error"
+    },
+    "idrive-labs/mgu-apps": {
+      "error": "repository not found (deleted, renamed or private)",
+      "errorSince": "2026-12-11T17:46:02Z",
+      "status": "error"
+    },
+    "jonthepilot/apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "commit": "6d0ac0f330a1408d756d347af7ca97e98dfa945a",
+      "inventory": [
+        {
+          "id": "cluster_themes",
+          "kind": "app",
+          "version": "0.13.24"
+        },
+        {
+          "id": "idrive_hud_widgets",
+          "kind": "app",
+          "version": "0.10.0"
+        }
+      ],
+      "layout": "repo-tree",
+      "status": "ok"
+    },
+    "robertnisipeanu/idrive-apps": {
+      "changedAt": "2026-12-11T17:46:02Z",
+      "layout": "catalog",
+      "published": {
+        "cluster-render": "0.9.4",
+        "robertn_waze_cluster": "0.7.1",
+        "waze-on-cluster": "0.16.1"
+      },
+      "status": "ok",
+      "upstreamSha256": "a16a083de2978777c255d191791113d5285adac5e39a8ddafdfe4e18a37215b1"
+    },
+    "timokhin/id7-eq-config": {
+      "status": "unread"
+    }
+  }
+}
