@@ -1,8 +1,8 @@
 {
   "catalog": {
-    "components": 23,
-    "sha256": "496a8ef609774e1dc51554b599d7dab802b2d9df2e5407c56d8d959939a397a0",
-    "updatedAt": "2026-12-11T17:46:02Z"
+    "components": 24,
+    "sha256": "540a7f97b108fcf0cfa2d4085c122b5126ece183b520391f2f6a8d14fae374bf",
+    "updatedAt": "2026-12-11T18:32:17Z"
   },
   "packages": {
     "aurelm-myairplay": {
@@ -144,6 +144,21 @@
       "tag": "v0.2.8",
       "verified": true,
       "version": "0.2.8"
+    },
+    "getproger_eq_config": {
+      "artifact": {
+        "name": "getproger_eq_config@0.0.5.tgz",
+        "sha256": "7d30b28b86fdd8a83c42e7542d15adf435a1c696bac38bbdcbd8c829943659e6",
+        "size": 440992,
+        "url": "https://github.com/timokhin/id7-eq-config/releases/download/0.0.5/getproger_eq_config%400.0.5.tgz"
+      },
+      "assetUpdatedAt": "2026-11-14T09:44:25Z",
+      "kind": "app",
+      "source": "timokhin/id7-eq-config",
+      "syncedAt": "2026-12-11T18:32:17Z",
+      "tag": "0.0.5",
+      "verified": true,
+      "version": "0.0.5"
     },
     "idv7lol": {
       "artifact": {
@@ -586,7 +601,12 @@
       "upstreamSha256": "a16a083de2978777c255d191791113d5285adac5e39a8ddafdfe4e18a37215b1"
     },
     "timokhin/id7-eq-config": {
-      "status": "unread"
+      "changedAt": "2026-12-11T18:32:17Z",
+      "layout": "releases",
+      "published": {
+        "getproger_eq_config": "0.0.5"
+      },
+      "status": "ok"
     }
   }
 }

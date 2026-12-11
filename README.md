@@ -131,7 +131,7 @@ npm test
 ## Catalog
 
 <!-- BEGIN GENERATED CATALOG (scripts/sync.mjs) -->
-_Catalog actualizat la 2026-12-11 · 23 pachete · `catalog.json` SHA-256 `496a8ef609774e1dc51554b599d7dab802b2d9df2e5407c56d8d959939a397a0`_
+_Catalog actualizat la 2026-12-11 · 24 pachete · `catalog.json` SHA-256 `540a7f97b108fcf0cfa2d4085c122b5126ece183b520391f2f6a8d14fae374bf`_
 
 ### Aplicații și unelte agregate
 
@@ -147,6 +147,7 @@ _Catalog actualizat la 2026-12-11 · 23 pachete · `catalog.json` SHA-256 `496a8
 | Cluster renderer | `cluster-render` | tool | 0.9.4 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | 2026-12-11 |
 | Ambient Drive Service | `dorin-ambient` | tool | 0.2.6 | [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive) | 2026-12-11 |
 | Ambient Drive | `dorin_ambientdrive` | app | 0.2.8 | [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive) | 2026-12-11 |
+| eq_config | `getproger_eq_config` | app | 0.0.5 | [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config) | 2026-12-11 |
 | idv7lol | `idv7lol` | app | 0.2.35 | [ALMSTRA/idv7lol](https://github.com/ALMSTRA/idv7lol) | 2026-12-11 |
 | Moonride streaming service | `jap-moonride` | tool | 0.3.4 | [JustAnotherPU/moonride](https://github.com/JustAnotherPU/moonride) | 2026-12-11 |
 | Node.js 22 | `jap-node22` | tool | 22.23.4 | [JustAnotherPU/mgu-apps](https://github.com/JustAnotherPU/mgu-apps) | 2026-12-11 |
@@ -174,7 +175,7 @@ _Catalog actualizat la 2026-12-11 · 23 pachete · `catalog.json` SHA-256 `496a8
 | 7 | [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) | repo tree (`mgu-repo.json`) | directă (nu poate fi agregată) | 0 | Repo tree, sursă implicită în MGU Store; furnizează mgu-inputgate și idrive7-renderd. |
 | 8 | [robertnisipeanu/idrive-apps](https://github.com/robertnisipeanu/idrive-apps) | release `catalog` | ok | 1 | Furnizează cluster-render (cerut de waze-hud și idv7lol). Waze on cluster exclus în favoarea JustAnotherPU/waze-hud. |
 | 9 | [ALMSTRA/idv7lol](https://github.com/ALMSTRA/idv7lol) | release `catalog` | ok | 1 |  |
-| 10 | [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config) | — | necitită încă | 0 |  |
+| 10 | [timokhin/id7-eq-config](https://github.com/timokhin/id7-eq-config) | assets în releases | ok | 1 |  |
 | 11 | [dorindumitras/ambient-drive](https://github.com/dorindumitras/ambient-drive) | release `catalog` | ok | 2 |  |
 | 12 | [aurelmarius/bmw-apps](https://github.com/aurelmarius/bmw-apps) | release `catalog` | ok | 7 |  |
 | 13 | [idrive-labs/mgu-apps](https://github.com/idrive-labs/mgu-apps) | — | ⚠️ eroare din 2026-12-11: repository not found (deleted, renamed or private) | 0 | La 2026-12-11 repository-ul nu era public (inexistent sau privat). |

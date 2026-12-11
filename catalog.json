@@ -346,6 +346,22 @@
       }
     },
     {
+      "id": "getproger_eq_config",
+      "kind": "app",
+      "version": "0.0.5",
+      "title": "eq_config",
+      "description": "Audio profiles and sound scene for BMW MGU",
+      "author": "timokhin",
+      "artifact": {
+        "name": "getproger_eq_config@0.0.5.tgz",
+        "size": 440992,
+        "sha256": "7d30b28b86fdd8a83c42e7542d15adf435a1c696bac38bbdcbd8c829943659e6",
+        "url": "https://github.com/timokhin/id7-eq-config/releases/download/0.0.5/getproger_eq_config%400.0.5.tgz"
+      },
+      "uninstallable": true,
+      "icon": "https://github.com/timokhin/id7-eq-config/releases/download/0.0.5/eq_config.png"
+    },
+    {
       "id": "idv7lol",
       "kind": "app",
       "title": "idv7lol",
